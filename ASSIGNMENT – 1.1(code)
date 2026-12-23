@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Library</title>
+  <style>
+    body { font-family: 'Times New Roman', serif; margin: 16px; }
+    header, nav, footer { background: #e8eef7; padding: 8px; }
+    main { display: flex; gap: 16px; }
+    section { flex: 3; }
+    aside { flex: 1; background: #f4f4f4; padding: 8px; }
+  </style>
+</head>
+<body>
+  <header><h1>City Library</h1></header>
+  <nav><a href="#books">Books</a> | <a href="#join">Join Us</a></nav>
+  <main>
+    <section id="books">
+      <article>
+        <h2>New Arrivals</h2>
+        <p>Web Design Basics is now available.</p>
+        <figure>
+          <svg width="120" height="50" role="img" aria-label="Book">
+            <rect width="120" height="50" fill="#1f5aa6"/>
+          </svg>
+          <figcaption>Book of the month</figcaption>
+        </figure>
+      </article>
+      <form id="join">
+        <h2>Membership Form</h2>
+        <label>Name: <input type="text" required></label><br>
+        <label>Email: <input type="email" required></label><br>
+        <label>Joining date: <input type="date"></label><br>
+        <button type="submit">Register</button>
+      </form>
+    </section>
+    <aside><h3>Timings</h3><p>Mon to Sat: 9 AM to 6 PM</p></aside>
+  </main>
+  <footer><p>&copy; 2026 City Library</p></footer>
+</body>
+</html>
